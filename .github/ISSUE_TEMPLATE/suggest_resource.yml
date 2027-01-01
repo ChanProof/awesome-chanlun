@@ -1,0 +1,44 @@
+name: Suggest a ChanLun Resource / 推荐缠论开源资源
+description: Propose a verifiable open-source ChanLun engine, visualization tool, benchmark, or free educational resource.
+title: "[Resource] "
+labels: ["resource-submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping keep **awesome-chanlun** complete and neutral!
+        Entries must be publicly verifiable open-source repositories, technical specs, or free educational resources (no paid signal groups, copy-trading, or return promises).
+  - type: input
+    id: name
+    attributes:
+      label: Project / Resource Name (项目或资源名称)
+      placeholder: e.g. owner/repo-name
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Public URL (公开链接)
+      placeholder: https://github.com/...
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category (所属分类)
+      options:
+        - Original Canon & Bilingual Study / 原著体系与双语学习
+        - Open-Source Engines & Libraries / 开源缠论引擎与量化框架
+        - Visualization, Workstations & Terminal Plugins / 可视化与终端插件
+        - Causal Replay & Look-Ahead Bias Benchmarks / 防未来函数基准
+        - Cryptographic Proof & Audit Trail Tools / 密码学存证与验真
+        - Methodology & Comparisons / 方法论与深度文章
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Neutral One-Line Description (中立客观的一句话介绍，EN/中文皆可)
+      placeholder: Factual summary of language, license, and core engineering scope.
+    validations:
+      required: true

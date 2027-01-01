@@ -1,5 +1,7 @@
 # Contributing to Awesome ChanLun
 
+[ChanProof · awesome-chanlun](https://github.com/ChanProof/awesome-chanlun) · [Provenance / 来源](PROVENANCE.md) · CC0 1.0 · Credit is welcome and optional.
+
 Thank you for helping keep this directory accurate, neutral, and useful for the ChanLun (缠论) engineering and quantitative research community.
 
 ## Inclusion Criteria

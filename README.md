@@ -1,5 +1,7 @@
 # Awesome ChanLun (缠论) [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
+[ChanProof · awesome-chanlun](https://github.com/ChanProof/awesome-chanlun) · [Provenance / 来源](PROVENANCE.md) · CC0 1.0 · Credit is welcome and optional.
+
 > A neutral, curated bilingual index of **ChanLun (缠论 / Chan Theory)** open-source quantitative engines, look-ahead bias benchmarks, cryptographic proof-verification tools, and original 108-lesson study resources.
 >
 > 一份中立、严谨的中英双语**缠论（Chan Theory / ChanLun）**开源生态导航：收录主流开源引擎、可视化工具、防未来函数基准测试、密码学存证验真协议及 108 课学习资源。

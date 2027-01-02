@@ -229,6 +229,29 @@ def test_neutrality_no_fabricated_scores_no_jargon_no_l7_l9() -> None:
             _require(jargon not in content, f"{path.name} leaks internal jargon/path: {jargon!r}")
 
 
+def test_causal_timestamp_inequality_semantics() -> None:
+    forbidden_ineq = ("confirm_k < birth_k", "confirm_k<birth_k")
+    for path in (EN_HANDBOOK, ZH_HANDBOOK, README_EN, README_ZH):
+        content = _read_utf8_no_bom(path)
+        for bad in forbidden_ineq:
+            _require(bad not in content, f"{path.name} contains inverted causal inequality: {bad!r}")
+
+    required_tokens = (
+        "extreme_k < confirm_k",
+        "birth_k = confirm_k <= k",
+        "record_ts < confirm_ts",
+        "birth_k > k",
+        "confirm_ts < ts",
+        "causal_order_violation",
+        "backfilled",
+        "confirm_ts >= extreme_ts",
+    )
+    for path in (EN_HANDBOOK, ZH_HANDBOOK):
+        content = _read_utf8_no_bom(path)
+        for tok in required_tokens:
+            _require(tok in content, f"{path.name} missing required causal inequality token: {tok!r}")
+
+
 def test_license_matches_provenance_baseline() -> None:
     baseline = json.loads(_read_utf8_no_bom(BASELINE_JSON))
     expected_sha = baseline["license_sha256"].lower()

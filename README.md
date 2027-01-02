@@ -7,6 +7,7 @@
 <p align="center">
   <a href="https://github.com/ChanProof"><b>ChanProof Org</b></a> ·
   <b>awesome-chanlun</b> ·
+  <a href="https://github.com/ChanProof/chanlun-108-canon-notes">chanlun-108-canon-notes (108课原著边界)</a> ·
   <a href="https://github.com/ChanProof/chanlun-bench">chanlun-bench (防未来函数评测)</a> ·
   <a href="https://github.com/ChanProof/chanproof-verify">chanproof-verify (离线密码学验真)</a> ·
   <a href="https://chanproof.com/?utm_source=github&utm_medium=readme&utm_campaign=awesome_chanlun&utm_content=top_nav">chanproof.com (官网)</a>
@@ -35,9 +36,9 @@
 | :--- | :--- | :--- |
 | **Want fast Python/Rust backtesting** (想做缠论回测与因子研究) | [`waditu/czsc`](https://github.com/waditu/czsc) · [`Vespa314/chan.py`](https://github.com/Vespa314/chan.py) · [`yijixiuxin/chanlun-pro`](https://github.com/yijixiuxin/chanlun-pro) | Mature open-source engines with multi-market data & strategy ecosystems |
 | **Want TradingView / Web / TDX charting** (想看盘画笔、段、中枢) | [`ibaihuo/chanvis`](https://github.com/ibaihuo/chanvis) · [`chan-structure-workstation`](https://github.com/JustinGongjj/chan-structure-workstation) · [`ChanlunX`](https://github.com/kldcty/ChanlunX) · [`rust-chan`](https://github.com/chan2zen/rust-chan) · [`chanlun_pine`](https://github.com/Ye-Yu-Mo/chanlun_pine) | Interactive Web, PWA, TradingView Pine v6 & desktop TDX plugins |
-| **Want to catch look-ahead bias / repainting** (想抓出隐藏未来函数与事后重绘) | **[`ChanProof/chanlun-bench`](https://github.com/ChanProof/chanlun-bench)** (`pip install chanlun-bench`) | Bar-by-bar `bars[:k+1]` causal replay referee + 40 synthetic 108-lesson fixtures |
+| **Want to catch look-ahead bias / repainting** (想抓出隐藏未来函数与事后重绘) | **[`ChanProof/chanlun-bench`](https://github.com/ChanProof/chanlun-bench)** (`v0.2.1`, `pip install chanlun-bench`) | Bar-by-bar `bars[:k+1]` causal replay referee + cross-platform (Tongdaxin / TradingView / Python) dual-snapshot CSV audit (`chanlun-bench audit-csv --demo`) |
 | **Want to verify zero-hindsight proofs offline** (想离线验真、防马后炮) | **[`ChanProof/chanproof-verify`](https://github.com/ChanProof/chanproof-verify)** (`pip install chanproof-verify`) · [Web Verifier](https://chanproof.com/verify?utm_source=github&utm_medium=readme&utm_campaign=awesome_chanlun&utm_content=quickpick_verify) | Zero-dependency pure-Python Ed25519 + SHA-256 notary chain + Merkle proof verifier |
-| **Want structured 108-lesson study** (想系统读 108 课原著与工程注记) | [ChanProof 108-Lesson Academy](https://chanproof.com/academy?utm_source=github&utm_medium=readme&utm_campaign=awesome_chanlun&utm_content=quickpick_academy) · [`chzhshch-blog-site`](https://github.com/gavfu/chzhshch-blog-site) | Free bilingual 108-lesson coordinates, glossary, cheatsheet & original archive |
+| **Want structured 108-lesson study** (想系统读 108 课原著与工程注记) | **[`ChanProof/chanlun-108-canon-notes`](https://github.com/ChanProof/chanlun-108-canon-notes)** · [`chanproof.com/learn`](https://chanproof.com/learn?utm_source=github&utm_medium=readme&utm_campaign=awesome_chanlun&utm_content=quickpick_learn) · [108-Lesson Academy](https://chanproof.com/academy?utm_source=github&utm_medium=readme&utm_campaign=awesome_chanlun&utm_content=quickpick_academy) · [`chzhshch-blog-site`](https://github.com/gavfu/chzhshch-blog-site) | Bilingual L1–L6 canon boundary cheatsheet, misconception comparisons, 108-lesson coordinates, glossary & original archive |
 
 <p align="center">
   <img src="docs/assets/ecosystem-map.png" alt="ChanLun Open-Source Ecosystem Map" width="100%" />
@@ -64,6 +65,7 @@
 
 ## Original Canon & Bilingual Study / 原著体系与双语学习
 
+- **[ChanProof/chanlun-108-canon-notes](https://github.com/ChanProof/chanlun-108-canon-notes)** (`MIT`) — Bilingual L1–L6 original-canon boundary cheatsheet (inclusion, fractals, strokes, characteristic-sequence segments, pivot core intervals) and common misconception comparisons grounded in the public *108 Lessons*, paired with [`chanproof.com/learn`](https://chanproof.com/learn?utm_source=github&utm_medium=readme&utm_campaign=awesome_chanlun&utm_content=canon_learn). / 中英双语 L1–L6 原著边界速查表与常见误区对照，清晰区分原著明文、未决边界与工程口径，配套 `chanproof.com/learn`。
 - [ChanProof 108-Lesson Bilingual Academy](https://chanproof.com/academy?utm_source=github&utm_medium=readme&utm_campaign=awesome_chanlun&utm_content=canon_academy) — Free Chinese + English index of all 108 Chan Theory lessons with structured takeaways, original-text coordinates, and engineering notes. / 免费中英双语 108 课缠论学院索引与工程笔记。
 - [ChanProof Core Axioms Cheatsheet & Glossary](https://chanproof.com/cheatsheet?utm_source=github&utm_medium=readme&utm_campaign=awesome_chanlun&utm_content=canon_cheatsheet) — Concise reference for K-bar inclusion, fractals, strokes, segments, pivots, and divergence definitions ([Glossary](https://chanproof.com/glossary?utm_source=github&utm_medium=readme&utm_campaign=awesome_chanlun&utm_content=canon_glossary)). / 缠论包含关系、分型、笔、段、中枢与背驰速查表与术语词典。
 - [gavfu/chzhshch-blog-site](https://github.com/gavfu/chzhshch-blog-site) — Open-source static archive of original *Chan Zhong Shuo Chan* blog posts for offline reading and textual verification. / 开源缠中说禅博客原文归档站点，便于原文查证与离线阅读。
@@ -98,8 +100,9 @@ Community frameworks are listed neutrally with deep respect for their long-term 
 
 ## Causal Replay & Look-Ahead Bias Benchmarks / 防未来函数基准与因果验证
 
-- **[ChanProof/chanlun-bench](https://github.com/ChanProof/chanlun-bench)** (`Python`, `MIT`, [PyPI](https://pypi.org/project/chanlun-bench/)) — Zero-dependency bar-by-bar prefix-truncation (`bars[:k+1]`) look-ahead bias referee with 40 deterministic synthetic OHLCV edge-case fixtures grounded in public 108-lesson rules. Measures `retroactive_repaint_rate`, `disappeared_signal_rate`, `timestamp_shift_rate`, and `prefix_vs_full_divergence`. Ships optional local adapters for `czsc` and `chan.py` (zero fabricated third-party scores).
+- **[ChanProof/chanlun-bench](https://github.com/ChanProof/chanlun-bench)** (`v0.2.1`, `Python`, `MIT`, [PyPI](https://pypi.org/project/chanlun-bench/)) — Zero-dependency bar-by-bar prefix-truncation (`bars[:k+1]`) look-ahead bias referee with 40 deterministic synthetic OHLCV edge-case fixtures grounded in public 108-lesson rules. Measures `retroactive_repaint_rate`, `disappeared_signal_rate`, `timestamp_shift_rate`, and `prefix_vs_full_divergence`. Also includes `audit-csv` for cross-platform dual-snapshot CSV repainting checks (Tongdaxin, TradingView, Python exports). Ships optional local adapters for `czsc` and `chan.py` (zero fabricated third-party scores).
   - **10-Second Run**: `pip install chanlun-bench && chanlun-bench run --demo`
+  - **Cross-Platform CSV Audit**: `chanlun-bench audit-csv --demo` (compare an earlier snapshot vs. a later snapshot to catch retroactive repainting, disappearances, backfills, and timestamp shifts / 跨平台 CSV 双快照防重绘体检)
 - [ChanProof Public Benchmarks Hub](https://chanproof.com/benchmarks?utm_source=github&utm_medium=readme&utm_campaign=awesome_chanlun&utm_content=bench_hub) — Bilingual overview of the causal-replay methodology, 8 geometric edge categories, and verifiable scorecard format. / 防未来函数评测方法论、8 大几何边界分类与评分卡规范专题页。
 
 ---
@@ -120,6 +123,7 @@ Community frameworks are listed neutrally with deep respect for their long-term 
 - [Open Verification Protocol Spec (`PROTOCOL_SPEC.md`)](https://github.com/ChanProof/chanproof-verify/blob/main/docs/PROTOCOL_SPEC.md) — RFC-style specification for canonical JSON serialization, Merkle tree domain separation, and `CHANPROOF_BLIND_COMMIT_V1`. / 开源密码学验真协议完整技术规范。
 - [Dev.to: Detecting Look-Ahead Bias in Chan Theory Engines (EN)](https://dev.to/chanproof/detecting-look-ahead-bias-in-chan-theory-chanlun-quantitative-engines-a-causal-replay--18hk) — Hands-on walkthrough using `chanlun-bench` prefix truncation.
 - [Dev.to: Building a Zero-Dependency Offline Ed25519 Audit Trail in Python (EN)](https://dev.to/chanproof/building-a-zero-dependency-offline-ed25519-sha-256-pre-trade-audit-trail-in-python-5f72) — How pure-Python RFC 8032 + blind pre-commit eliminates hindsight bias.
+- [Dev.to: How to Actually Test for Non-Repainting Indicators (Tongdaxin, TradingView Pine & Python)](https://dev.to/chanproof/how-to-actually-test-for-non-repainting-indicators-a-neutral-guide-for-tongdaxin-tradingview-4e58) — Neutral cross-platform guide to dual-snapshot CSV and prefix-replay verification across Tongdaxin, TradingView Pine, and Python workflows.
 
 ---
 
@@ -141,6 +145,7 @@ Open a Pull Request or use our [Suggest a Resource issue form](https://github.co
 <p align="center">
   <b>ChanProof Open Research Lab</b> ·
   <a href="https://chanproof.com/?utm_source=github&utm_medium=readme&utm_campaign=awesome_chanlun&utm_content=footer_home">Website</a> ·
+  <a href="https://github.com/ChanProof/chanlun-108-canon-notes">chanlun-108-canon-notes</a> ·
   <a href="https://github.com/ChanProof/chanlun-bench">chanlun-bench</a> ·
   <a href="https://github.com/ChanProof/chanproof-verify">chanproof-verify</a> ·
   <a href="https://www.youtube.com/@chanproof-chanlun-lianghua">YouTube</a> ·

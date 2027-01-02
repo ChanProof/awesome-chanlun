@@ -23,7 +23,7 @@
 
 # Awesome ChanLun (缠论开源生态导航)
 
-[ChanProof · awesome-chanlun](https://github.com/ChanProof/awesome-chanlun) · [Provenance / 来源](PROVENANCE.md) · CC0 1.0 · Credit is welcome and optional.
+[ChanProof · awesome-chanlun](https://github.com/ChanProof/awesome-chanlun) · [中文导航 (`README.zh-CN.md`)](./README.zh-CN.md) · [Neutral L1–L6 Handbook (EN)](./docs/NEUTRAL_L1_L6_BENCHMARK_HANDBOOK_EN.md) · [中立对照手册 (中文)](./docs/中立开源缠论L1_L6口径与防重绘对照手册_ZH.md) · [Provenance / 来源](PROVENANCE.md) · CC0 1.0 · Credit is welcome and optional.
 
 > **Find the right ChanLun (缠论 / Chan Theory) open-source engine, visualization tool, look-ahead bias benchmark, cryptographic verifier, or 108-lesson study resource in 10 seconds.**  
 > **10 秒找到靠谱的缠论开源工具**：中立收录主流开源引擎、看盘插件、防未来函数评测基准、密码学存证验真与 108 课双语学习资源。
@@ -118,6 +118,8 @@ Community frameworks are listed neutrally with deep respect for their long-term 
 
 ## Methodology, Comparisons & Technical Articles / 方法论、客观对比与深度教程
 
+- **[Neutral Open-Source ChanLun L1–L6 Benchmark Handbook (EN)](./docs/NEUTRAL_L1_L6_BENCHMARK_HANDBOOK_EN.md)** — Neutral engineering taxonomy covering L1 inclusion order, L2 strict old vs. new strokes & intra-stroke breaks, L3 feature-sequence gaps, L4/L5 pivot merging & recursion, and L6 objective MACD comparisons, plus a standardized 6-step self-test checklist using `chanlun-bench` and `chanlun-108-canon-notes`.
+- **[中立开源缠论 L1–L6 口径与防重绘对照手册（中文）](./docs/中立开源缠论L1_L6口径与防重绘对照手册_ZH.md)** — 完整中文对照版：五大工程口径分叉类别与 6 步可复现自检清单（零拉踩、零捏造第三方跑分）。
 - [ChanLun Engine Design Comparison (EN/ZH)](https://chanproof.com/compare/chanlun-engines?utm_source=github&utm_medium=readme&utm_campaign=awesome_chanlun&utm_content=method_compare) — Objective comparison of design axes across `waditu/czsc`, `Vespa314/chan.py`, and strict causal verification (zero fabricated third-party scores). / 主流缠论开源引擎工程架构维度客观横评。
 - [Causal Replay Methodology (`METHODOLOGY.md`)](https://github.com/ChanProof/chanlun-bench/blob/main/METHODOLOGY.md) — Formal definitions of repainting metrics, synthetic dataset invariants, and blind-commit manifest hashing. / 逐根截断重绘率指标与盲提交规范定义。
 - [Open Verification Protocol Spec (`PROTOCOL_SPEC.md`)](https://github.com/ChanProof/chanproof-verify/blob/main/docs/PROTOCOL_SPEC.md) — RFC-style specification for canonical JSON serialization, Merkle tree domain separation, and `CHANPROOF_BLIND_COMMIT_V1`. / 开源密码学验真协议完整技术规范。
